@@ -2,6 +2,13 @@
 
 ## Crowdin connection
 
+The Github Actions Crowdin integration is a method to upload sources to a Crowdin Enterprise project and download the translations.
+The downloaded translations are stored in a separate branch and an PR is created depending on the configuration.
+Technically you could create an GitHub action to auto-merge PRs from the Crowdin branch and delete the branch.
+
+### Merging
+The Pull Requests need to be merged manually (unless a GitHub action is created), the branch should be deleted to make sure it's always up-to-date
+
 ### Configuration file
 Location: Configuration/crowdin.yml
 
