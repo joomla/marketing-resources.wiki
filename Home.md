@@ -13,7 +13,8 @@ base_url: "https://joomla.crowdin.com" = Is the main Crowdin address for Joomla.
 preserve_hierarchy: true = Save directory structure on server
 ```
 
-**Files**
+**Files** [Crowdin Configuration File](https://support.crowdin.com/enterprise/configuration-file/)
+
 There are various ways to do the configuration file and as well various options to let the system take the actions you want.
 The below method is the one mostly used in our projects.
 You have a source (which file), a dest (where should it be in Crowdin), translation (how should the translation be downloaded and stored), type (which filetype should it use).
