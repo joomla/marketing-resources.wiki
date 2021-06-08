@@ -15,8 +15,8 @@ preserve_hierarchy: true = Save directory structure on server
 
 **Files** [Crowdin Configuration File](https://support.crowdin.com/enterprise/configuration-file/)
 
-There are various ways to do the configuration file and as well various options to let the system take the actions you want.
-The below method is the one mostly used in our projects.
+There are various ways to do the configuration file and as well various options to let the system take the actions you want.<br/>
+The below method is the one mostly used in our projects.<br/>
 You have a source (which file), a dest (where should it be in Crowdin), translation (how should the translation be downloaded and stored), type (which filetype should it use).
 
 ```yaml
@@ -28,3 +28,9 @@ files:
 ```
 ### Github Actions
 https://support.crowdin.com/github-crowdin-action/
+
+The GitHub action is basically the engine, the cronjob which does the 2-way communication between Crowdin and GitHub.<br/>
+Depending on the settings used, it takes certain actions for the configuration file defined in the action.<br/>
+Technically you are able to use multiple GitHub actions and thus configuration files.<br/>
+What all options do is described on their own GitHub repository and from time to time a new version and options come available.
+[https://github.com/crowdin/github-action](https://github.com/crowdin/github-action)
