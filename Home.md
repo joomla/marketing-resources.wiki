@@ -2,7 +2,7 @@
 
 ## Crowdin connection
 
-## Configuration file
+### Configuration file
 Location: Configuration/crowdin.yml
 
 ```yaml
